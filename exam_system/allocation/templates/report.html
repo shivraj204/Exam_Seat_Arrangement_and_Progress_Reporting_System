@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>Report</title></head>
+<body>
+    <h1>Report for {{ exam }}</h1>
+    <a href="?excel">Download Excel</a> | <a href="?pdf">Download PDF</a>
+    <ul>
+        {% for alloc in allocations %}
+            <li>{{ alloc }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
